@@ -12,9 +12,6 @@ Trail-AI/
 ├── 01-Fundamentos/
 ├── 02-Modelos/
 ├── 03-Arquiteturas/
-│   ├── RAG
-│   ├── MCP
-│   └── Observabilidade
 ├── 04-Mecanicas/
 ├── 05-Pratica/
 ├── 06-design-de-solucoes/
